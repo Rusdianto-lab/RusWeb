@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RusWeb - Solusi Digital Modern untuk Bisnis Anda</title>
+    <!-- 1. Bootstrap CSS (Wajib ada agar class bootstrap bekerja) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- 2. Google Fonts (Roboto) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- 3. Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Font Awesome untuk Ikon (Opsional, pengganti emoji) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body class="d-flex flex-column min-vh-100 bg-primary bg-opacity-10">
+    <!-- Header / Navbar -->
+    <!-- Menggunakan class Bootstrap navbar agar responsif -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm"
+    >
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold text-primary" href="#">
+          <!-- Jika punya logo gambar, uncomment baris bawah -->
+          <img src="/asset/logo.jpeg" alt="Logo RusWeb" height="40" />
+          RusWeb
+        </a>
+
+        <!-- Tombol Toggle untuk Mobile -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link btn btn-light text-dark px-3 ms-2" href="/"
+                >Beranda</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link btn btn-light text-dark px-3 ms-2"
+                href="/layanan"
+                >Layanan</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link btn btn-light text-dark px-3 ms-2"
+                href="/portofolio/"
+                >Portofolio</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link btn btn-light text-dark px-3 ms-2"
+                href="/tentang/"
+                >Tentang</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link btn btn-light text-dark px-3 ms-2"
+                href="/Skill/"
+                >Keahlian</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link btn btn-light text-dark px-3 ms-2"
+                href="/kontak/"
+                >Kontak</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="contact" class="contact py-5" style="margin-top: 80px">
+      <div class="container">
+        <!-- Judul -->
+        <div class="text-center mb-5">
+          <h1 class="fw-bold">Contact Me</h1>
+          <p class="text-muted">
+            Silakan hubungi saya untuk kerja sama atau pertanyaan.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- KIRI: INFO -->
+          <div class="col-lg-5">
+            <div class="p-4 shadow-sm rounded bg-white h-100">
+              <h4 class="fw-bold mb-3">Informasi Kontak</h4>
+
+              <p>
+                <i class="fas fa-envelope text-primary me-2"></i>
+                email@email.com
+              </p>
+
+              <p>
+                <i class="fas fa-phone text-primary me-2"></i>
+                +62 812-3456-7890
+              </p>
+
+              <p>
+                <i class="fas fa-map-marker-alt text-primary me-2"></i>
+                Indonesia
+              </p>
+
+              <hr />
+
+              <h6 class="fw-bold">Social Media</h6>
+              <div class="mt-2">
+                <i class="fab fa-instagram me-3"></i>
+                <i class="fab fa-linkedin me-3"></i>
+                <i class="fab fa-github"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- KANAN: FORM -->
+          <div class="col-lg-7">
+            <div class="p-4 shadow-sm rounded bg-white">
+              <form>
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Nama"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="Email"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <textarea
+                    class="form-control"
+                    rows="5"
+                    placeholder="Pesan"
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">
+                  Kirim Pesan
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4 bg-dark text-white text-center fixed-bottom">
+      <div class="container">
+        <p class="mb-0">&copy; 2026 RusWeb. Semua hak dilindungi.</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS (Wajib untuk Dropdown & Navbar Mobile) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
